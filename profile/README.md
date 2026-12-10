@@ -25,4 +25,4 @@ Write to hello@nextmeteo.io, or use **Menu › Send feedback** inside the app: i
 
 Forecast data from [Open-Meteo](https://open-meteo.com) (CC BY 4.0), which brings together the national weather services behind each model. NextMeteo is not a warning service: for life-threatening weather, follow your national meteorological service.
 
-<sub>Made in Buenos Aires. Atlas portraits are licensed CC BY-NC-ND 4.0.</sub>
+<sub>Atlas portraits are licensed CC BY-NC-ND 4.0.</sub>

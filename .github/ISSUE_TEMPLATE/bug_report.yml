@@ -1,0 +1,40 @@
+name: Something looks wrong
+description: A bug, a wrong number, or something that does not behave as expected
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The fastest report is **Menu › Send feedback** inside the app, which fills in the build for you. Spanish is welcome too.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place, profile and model
+      placeholder: "Mar del Plata · Marine · ECMWF IFS"
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where were you using it?
+      options:
+        - Phone, in the browser
+        - Phone, installed app
+        - Computer, in the browser
+        - Computer, installed app
+        - Tablet
+  - type: input
+    id: build
+    attributes:
+      label: Build
+      description: Menu › About shows it (for example a1b2c3d).
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image here if you have one.

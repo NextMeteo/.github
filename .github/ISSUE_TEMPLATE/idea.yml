@@ -1,0 +1,20 @@
+name: An idea
+description: A variable, a profile, a model or a way of reading the weather you would like to see
+labels: ["idea"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What decision are you trying to make?
+      description: Start from the situation (a flight, a passage, a harvest, a run), not the feature. It helps us find the right answer.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Closest profile
+      options: [Glance, Everyday, Drone, Marine, VFR Pilot, Agri, None of these]

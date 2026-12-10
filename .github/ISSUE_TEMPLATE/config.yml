@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Write to us
+    url: mailto:hello@nextmeteo.io
+    about: Questions, plans, the Humanitarian & NGOs plan, press.
+  - name: Open the app
+    url: https://app.nextmeteo.io
+    about: Menu › Send feedback sends a report with the build already filled in.

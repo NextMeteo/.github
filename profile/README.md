@@ -1,17 +1,13 @@
 <img src="nextmeteo-github-social-preview-1280x640.png" alt="NextMeteo. Weather intelligence. Better decisions. Identify your window with multi-model forecasts, an intuitive interface and hour-by-hour checks against your limits." width="100%">
 
 ### Weather intelligence. Better decisions.
-Identify your window with multi-model forecasts, an intuitive interface and hour-by-hour checks against your limits.
+**A forecasting instrument for decisions that depend on the weather.**
 
-**Inteligencia meteorológica. Mejores decisiones.**
+NextMeteo reads global forecast models from the world's major weather centres side by side (such as the UK Met Office, DWD, ECMWF, ECCC and NOAA) and lays them out as a meteogram: every variable on one timeline, the sky in layers from the ground to 15 km. Set operational thresholds, caution and no-go, for each variable, and every hour gets a verdict with the reason in one sentence. Where the models agree, you can plan. Where they part, you keep a margin.
 
-Encontrá tu ventana con pronósticos multimodelo, una interfaz intuitiva y un chequeo hora por hora frente a tus límites.
+It opens simple and goes as deep as you need: drone flights, passages at sea, VFR flying, field work, or just your weekend.
 
-NextMeteo is a meteogram-first weather app. It reads five global models side by side (UK Met Office, DWD ICON, ECMWF IFS, ECCC GEM and NOAA GFS), shows where they agree and where they do not, and lays the forecast out as a timeline you can act on: for drone flights, passages at sea, VFR flying, field work, or just your weekend.
-
-NextMeteo es una app del tiempo centrada en el meteograma. Lee cinco modelos globales lado a lado, muestra dónde coinciden y dónde no, y presenta el pronóstico como una línea de tiempo para decidir.
-
-[**Open the app**](https://app.nextmeteo.io) · [nextmeteo.io](https://nextmeteo.io) · [Español](https://nextmeteo.io/es/) · hello@nextmeteo.io
+[**Open the app**](https://app.nextmeteo.io) · [nextmeteo.io](https://nextmeteo.io) · hello@nextmeteo.io
 
 [Instagram](https://www.instagram.com/nextmeteo/) · [LinkedIn](https://www.linkedin.com/in/next-meteo-403796450/)
 
@@ -32,3 +28,5 @@ Write to hello@nextmeteo.io, or use **Menu › Send feedback** inside the app: i
 Forecast data from [Open-Meteo](https://open-meteo.com) (CC BY 4.0), which brings together the national weather services behind each model. NextMeteo is not a warning service: for life-threatening weather, follow your national meteorological service.
 
 <sub>Atlas portraits are licensed CC BY-NC-ND 4.0.</sub>
+
+*Identify your window.*

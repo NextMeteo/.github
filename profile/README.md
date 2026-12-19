@@ -1,4 +1,4 @@
-<img src="nextmeteo-github-social-preview-1280x640.png" alt="NextMeteo. Weather intelligence. Better decisions. A NextMeteo meteogram of São Paulo for 19 to 25 November 2026: wind, temperature, gusts, cloud by height, precipitation and pressure on one timeline." width="100%">
+<img src="nextmeteo-github-social-preview-1280x640.png" alt="NextMeteo. Weather intelligence. Better decisions. A forecasting instrument for decisions that depend on the weather. A NextMeteo meteogram of São Paulo for 19 to 25 November 2026: wind, temperature, gusts, cloud by height, precipitation and pressure on one timeline." width="100%">
 
 ### Weather intelligence. Better decisions.
 **A forecasting instrument for decisions that depend on the weather.**
